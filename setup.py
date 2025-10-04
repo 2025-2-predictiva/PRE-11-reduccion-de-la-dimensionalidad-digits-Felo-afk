@@ -10,7 +10,7 @@ setup(
         "pytest",
         "pandas",
         "matplotlib",
-        "scikit-learn",
+        "scikit-learn == 1.6.1",
         "seaborn",
         "umap-learn",
     ],
